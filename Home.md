@@ -1,3 +1,4 @@
-Materials for the demo of customising GitHub Copilot: instructions, slash commands, skills, hooks and MCP.
+Materials for the ECRI Research Computing and Data Science hackathon.
 
-- [Demo](Demo): the five demos, with every prompt and file to copy
+- [Demo](Demo): the demo of customising GitHub Copilot, with every prompt and file to copy
+- [Projects](Projects): the five projects for the rest of the day

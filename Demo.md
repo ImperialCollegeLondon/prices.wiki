@@ -214,4 +214,4 @@ An MCP server gives the agent tools that reach outside the repository. This one 
 
 ## Chris Cooling's talk
 
-[Building an AI Workflow for Teaching Material Conversion (Imperial login required)](https://teams.microsoft.com/l/message/19:meeting_M2EzN2Y5ZTEtNGI1OS00NjFlLTgyYzAtNzU5MTlhZmVlZWM5@thread.v2/1792406790666?context=%7B%22contextType%22%3A%22chat%22%7D)
+[Building an AI Workflow for Teaching Material Conversion (Imperial login required)](https://imperiallondon-my.sharepoint.com/:p:/g/personal/cmc310_ic_ac_uk/IQBhZDvoXJlHTI0odWBhITZJAWTvnWX-bJSRok5vkELMYBQ?e=IPZuoS)
